@@ -234,6 +234,7 @@ public class MemberServiceImpl implements MemberService {
 		insert into user_auth(USER_ID, AUTH)
 		values(#{userId}, #{auth})
 	</insert>
+</mapper>
 ```
 
 </div>
