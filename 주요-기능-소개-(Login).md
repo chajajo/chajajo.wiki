@@ -248,7 +248,15 @@ public class MemberServiceImpl implements MemberService {
 <summary>Image</summary>
 <div markdown="1">
 
-![image](https://github.com/chajajo/chajajo/assets/97944505/ab25667c-2b26-4b01-b13a-db9f1f8422f3)
+### 로그인 페이지
+
+<img width="70%" height="70%" alt="로그인" src="https://github.com/chajajo/chajajo/assets/97944505/e6b27868-0013-4bd3-be06-88a0c2e7533b">
+
+<br><br><br><br>
+
+### 회원가입 페이지
+
+<img width="70%" height="70%" alt="회원가입" src="https://github.com/chajajo/chajajo/assets/97944505/31383948-edb5-4d58-8e48-5d7f450659c8">
 
 </div>
 </details>
