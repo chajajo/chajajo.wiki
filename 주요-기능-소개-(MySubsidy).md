@@ -442,7 +442,15 @@ public class RecommendationServiceImpl implements RecommendationService {
 <summary>Image</summary>
 <div markdown="1">
 
-![image](https://github.com/chajajo/chajajo/assets/97944505/ab25667c-2b26-4b01-b13a-db9f1f8422f3)
+### 나만의 보조금 찾기 1
+
+<img width="70%" height="70%" alt="나만의 보조금 찾기 1" src="https://github.com/chajajo/chajajo/assets/97944505/0a8a3b7d-c723-4115-9d93-16f0eacfb26a">
+
+<br><br><br><br>
+
+### 나만의 보조금 찾기 2
+ 
+<img width="70%" height="70%" alt="나만의 보조금 찾기 2" src="https://github.com/chajajo/chajajo/assets/97944505/219ff64d-ebcd-42fc-8ed2-eb338cd7f8e8">
 
 </div>
 </details>
