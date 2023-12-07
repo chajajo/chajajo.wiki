@@ -114,7 +114,9 @@ public class ServiceServiceImpl implements ServiceService {
 <summary>Image</summary>
 <div markdown="1">
 
-![image](https://github.com/chajajo/chajajo/assets/97944505/ab25667c-2b26-4b01-b13a-db9f1f8422f3)
+### 메인 페이지
+
+<img width="70%" height="70%" alt="메인" src="https://github.com/chajajo/chajajo/assets/97944505/dfa6cb89-ac32-4bba-b0f1-d0a6f4e12b51">
 
 </div>
 </details>
